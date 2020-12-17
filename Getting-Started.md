@@ -6,4 +6,4 @@ If you are unfamiliar with Binary Encryption, it works by scrambling the data, o
 ***
 To find all the units, right click and you will find a new root category titled IO, aka Input/Output.
 
-
+![Fuzzy Finder](https://www.lifeandstylemedia.com/images/manuals/bolt/binarysave/fuzzyfinder.png)
