@@ -2,7 +2,8 @@ Working with Saved variables is great for smaller and less sensitive data. You m
 
 If you are unfamiliar with Binary Encryption, it works by scrambling the data, obfuscating what is actually there. If you opened a file saved using binary, you would see a series of symbols and random looking text. The encryptor knows how to get back the data, but it can not be directly modified without first reversing the encryption files back into the data type. It is never truly possible to be unhackable, but it will provide much better protection then a strictly text based solution. If you need a modifiable solution, you are best using something like JSON.
 
-**Fuzzy Finder**
+### Fuzzy Finder
+***
 To find all the units, right click and you will find a new root category titled IO, aka Input/Output.
 
 
