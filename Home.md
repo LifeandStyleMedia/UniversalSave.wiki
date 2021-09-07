@@ -1,1 +1,1 @@
-Welcome to the UniversalSave wiki!
+Thank you for your interest in using and learning about Universal Save. For all individual other C# and Visual Scripting extensions, please visit our [Asset Library](https://www.lifeandstylemedia.com/library.php).
